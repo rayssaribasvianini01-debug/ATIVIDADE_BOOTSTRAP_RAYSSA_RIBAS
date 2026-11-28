@@ -6,61 +6,203 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projeto 05 - Dashboard</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f6f1eb;
+            color: #2f2622;
+            min-height: 100vh;
+        }
+
+        .logo-rhode {
+            font-size: 1.75rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+            color: #2f2622;
+            text-decoration: none;
+        }
+
+        .alert-rhode {
+            background-color: #efe4d6;
+            border-color: #dcc7ae;
+            color: #2f2622;
+            border-radius: 12px;
+        }
+
+        .card-rhode {
+            background-color: #fffdfa;
+            border: 1px solid #e5d8c8;
+            border-radius: 16px;
+        }
+
+        .table-rhode thead th {
+            background-color: #3a2e28;
+            color: #fdfaf6;
+            border-color: #3a2e28;
+            font-weight: 500;
+        }
+
+        .table-rhode tbody td {
+            border-color: #ede2d5;
+            vertical-align: middle;
+        }
+
+        .btn-rhode {
+            background-color: #3a2e28;
+            border-color: #3a2e28;
+            color: #fdfaf6;
+            font-weight: 500;
+        }
+
+        .btn-rhode:hover,
+        .btn-rhode:focus {
+            background-color: #54433a;
+            border-color: #54433a;
+            color: #ffffff;
+        }
+
+        .btn-ver-rhode {
+            background-color: #f7c8d0;
+            border-color: #f7c8d0;
+            color: #3b2d2f;
+            font-weight: 500;
+        }
+
+        .btn-ver-rhode:hover,
+        .btn-ver-rhode:focus {
+            background-color: #eeb2bd;
+            border-color: #eeb2bd;
+            color: #2c2022;
+        }
+
+        .badge-disponivel {
+            background-color: #e6d5c1;
+            color: #2f2622;
+        }
+
+        .badge-destaque {
+            background-color: #f7c8d0;
+            color: #3b2d2f;
+        }
+
+        .badge-breve {
+            background-color: #f3ebe0;
+            color: #6b5a50;
+            border: 1px solid #dcc7ae;
+        }
+    </style>
 </head>
 
-<body class="bg-ligth">
-    <div class="container my-5">
-        <!-- alerta dispensável -->
-        <div class="alert alert-info alert-dismissible fade show" role="alert">
-            <strong>Bem-vindo!</strong> Você chegou ao projeto final da trilha de Booststrap.
-            <button class="btn-close" type="button" data-bs-dismiss="alert"></button>
-        </div>
-
-        <!-- Cabeçalho com botão de Modal -->
+<body>
+    <div class="container my-4">
+        <!-- Barra superior -->
         <div class="d-flex justify-content-between align-items-center mb-4">
-            <h2>Gestão de Projetos</h2>
-            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="alert"></button>
+            <a href="index.html" class="btn btn-outline-secondary">← Voltar ao Portfólio</a>
+            <a href="desafio3.html" class="logo-rhode">rhode</a>
         </div>
 
-        <!-- Tabela Responsiva -->
-        <div class="card shadow-sm">
-            <div class="table-responsive">
-                <table class="table table-hover align-middle mb-0">
-                    <thead class="table-dark">
-                        <tr>
-                            <th>Projeto</th>
-                            <th>Conceito Principal</th>
-                            <th>Status</th>
-                            <th>Ação</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>01. Cartão de Perfil</td>
-                            <td>Containers e Espaçamento</td>
-                            <td><span class="badge bg-success">Concluído</span></td>
-                            <td><button class="btn btn-sm btn-outline-primary">Ver</button></td>
-                        </tr>
+        <!-- Aviso fechável -->
+        <div class="alert alert-rhode alert-dismissible fade show mb-4" role="alert">
+            <strong>Bem-vinda!</strong> Você chegou ao painel da coleção <strong>rhode</strong> no projeto final.
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fechar"></button>
+        </div>
 
-                        <tr>
-                            <td>02. Galeria</td>
-                            <td>Sistema de Grid (12 colunas)</td>
-                            <td><span class="badge bg-success">Concluído</span></td>
-                            <td><button class="btn btn-sm btn-outline-primary">Ver</button></td>
-                        </tr>
+        <!-- Cabeçalho do dashboard -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+            <h2 class="fw-bold mb-0">Gestão da Coleção</h2>
+            <a href="desafio4.html" class="btn btn-rhode">+ Novo Cadastro no Club</a>
+        </div>
 
-                        <tr>
-                            <td>05. Dashboard</td>
-                            <td>Modais, Tabelas e Componentes</td>
-                            <td><span class="badge bg-warning text-dark">Em andamento</span></td>
-                            <td><button class="btn btn-sm btn-outline-primary">Ver</button></td>
-                        </tr>
-                    </tbody>
-                </table>
+        <!-- Tabela -->
+        <div class="card card-rhode shadow-sm">
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-hover table-rhode mb-0">
+                        <thead>
+                            <tr>
+                                <th scope="col" class="ps-4">Linha / Item</th>
+                                <th scope="col">Conceito Principal</th>
+                                <th scope="col">Status</th>
+                                <th scope="col" class="text-end pe-4">Ação</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="ps-4 fw-medium">01. Peptide Lip Tint</td>
+                                <td>Acabamento gloss & hidratação labial</td>
+                                <td><span class="badge badge-disponivel rounded-pill px-3 py-2">Disponível</span></td>
+                                <td class="text-end pe-4">
+                                    <button type="button" class="btn btn-sm btn-ver-rhode px-3" data-bs-toggle="modal"
+                                        data-bs-target="#modalItem" data-titulo="01. Peptide Lip Tint"
+                                        data-descricao="Brilho luminoso e hidratação com peptídeos em tons como Espresso, Caramel e Matcha."
+                                        data-link="desafio2.html" data-texto-link="Ver na Galeria">
+                                        Ver
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="ps-4 fw-medium">02. Glazing Milk & Campanha</td>
+                                <td>Estética glazed & luminosidade diária</td>
+                                <td><span class="badge badge-destaque rounded-pill px-3 py-2">Em destaque</span></td>
+                                <td class="text-end pe-4">
+                                    <button type="button" class="btn btn-sm btn-ver-rhode px-3" data-bs-toggle="modal"
+                                        data-bs-target="#modalItem" data-titulo="02. Glazing Milk & Campanha"
+                                        data-descricao="Foco em pele viçosa, textura leve e apresentação editorial na landing page."
+                                        data-link="desafio3.html" data-texto-link="Ver na Landing Page">
+                                        Ver
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="ps-4 fw-medium">03. Edição Limitada Club</td>
+                                <td>Lançamentos sazonais & acesso antecipado</td>
+                                <td><span class="badge badge-breve rounded-pill px-3 py-2">Em breve</span></td>
+                                <td class="text-end pe-4">
+                                    <button type="button" class="btn btn-sm btn-ver-rhode px-3" data-bs-toggle="modal"
+                                        data-bs-target="#modalItem" data-titulo="03. Edição Limitada Club"
+                                        data-descricao="Novidades exclusivas e edições especiais reservadas para membros do rhode club."
+                                        data-link="desafio4.html" data-texto-link="Ir para Cadastro">
+                                        Ver
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
         </div>
     </div>
 
+    <!-- Modal de detalhes -->
+    <div class="modal fade" id="modalItem" tabindex="-1" aria-labelledby="modalItemLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content card-rhode">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold" id="modalItemLabel">Detalhes</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="modalItemDescricao" class="mb-0 text-muted"></p>
+                </div>
+                <div class="modal-footer border-0 pt-0">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <a href="#" id="modalItemLink" class="btn btn-rhode">Abrir página</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const modalItem = document.getElementById('modalItem');
+        modalItem.addEventListener('show.bs.modal', (event) => {
+            const button = event.relatedTarget;
+            document.getElementById('modalItemLabel').textContent = button.getAttribute('data-titulo');
+            document.getElementById('modalItemDescricao').textContent = button.getAttribute('data-descricao');
+            const linkEl = document.getElementById('modalItemLink');
+            linkEl.href = button.getAttribute('data-link');
+            linkEl.textContent = button.getAttribute('data-texto-link');
+        });
+    </script>
 </body>
 
 </html>
