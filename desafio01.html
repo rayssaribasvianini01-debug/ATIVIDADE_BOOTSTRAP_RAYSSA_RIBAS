@@ -15,6 +15,12 @@
             min-height: 100vh;
         }
 
+        .barra-desafios {
+            background-color: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid #f2c6ce;
+        }
+
         .btn-rosa-bebe {
             background-color: #f7c8d0;
             border-color: #f7c8d0;
@@ -23,7 +29,8 @@
         }
 
         .btn-rosa-bebe:hover,
-        .btn-rosa-bebe:focus {
+        .btn-rosa-bebe:focus,
+        .btn-rosa-bebe.active {
             background-color: #eeb2bd;
             border-color: #eeb2bd;
             color: #2c2022;
@@ -31,12 +38,24 @@
     </style>
 </head>
 
-<body class="bg-ligth">
-    <!-- Container centralizado com margem superior(mt-5) -->
-    <div class="container mt-5">
-        <div class="mb-3">
-            <a href="index.html" class="btn btn-outline-secondary">← Voltar ao Portfólio</a>
+<body class="bg-light">
+    <!-- Barra superior unificada dos desafios -->
+    <header class="barra-desafios sticky-top shadow-sm">
+        <div class="container py-2 d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <a href="index.html" class="btn btn-sm btn-outline-secondary">← Voltar ao Portfólio</a>
+
+            <nav aria-label="Todos os desafios" class="d-flex flex-wrap align-items-center gap-1 gap-sm-2">
+                <a href="desafio01.html" class="btn btn-sm btn-rosa-bebe active" aria-current="page">Desafio 1</a>
+                <a href="desafio02.html" class="btn btn-sm btn-outline-secondary">Desafio 2</a>
+                <a href="desafio03.html" class="btn btn-sm btn-outline-secondary">Desafio 3</a>
+                <a href="desafio04.html" class="btn btn-sm btn-outline-secondary">Desafio 4</a>
+                <a href="desafio05.html" class="btn btn-sm btn-outline-secondary">Desafio 5</a>
+            </nav>
         </div>
+    </header>
+
+    <!-- Container centralizado com margem superior (mt-5) -->
+    <main class="container mt-5 pb-5">
         <div class="card mx-auto shadow-sm" style="max-width: 400px;">
             <div class="card-body text-center p-4">
                 <img src="perfil1.png" alt="Foto de Perfil" class="rounded-circle mb-3 border-3 border"
@@ -45,12 +64,12 @@
                 <p class="text-muted mb-3">Rhode Beauty</p>
                 <p class="card-text mb-4">Modelo, empreendedora e criadora ligada a moda, beleza e estética digital.</p>
                 <div class="d-grid gap-2">
-                    <a href="index.html" class="btn btn-rosa-bebe">Portifolio</a>
+                    <a href="index.html" class="btn btn-rosa-bebe">Portfólio</a>
                     <a href="#" class="btn btn-outline-secondary">LinkedIn</a>
                 </div>
             </div>
         </div>
-    </div>
+    </main>
 
 </body>
 

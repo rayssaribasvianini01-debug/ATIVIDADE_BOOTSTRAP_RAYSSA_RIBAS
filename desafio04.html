@@ -13,8 +13,29 @@
             min-height: 100vh;
         }
 
+        .barra-desafios {
+            background-color: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid #f2c6ce;
+        }
+
+        .btn-rosa-bebe {
+            background-color: #f7c8d0;
+            border-color: #f7c8d0;
+            color: #3b2d2f;
+            font-weight: 500;
+        }
+
+        .btn-rosa-bebe:hover,
+        .btn-rosa-bebe:focus,
+        .btn-rosa-bebe.active {
+            background-color: #eeb2bd;
+            border-color: #eeb2bd;
+            color: #2c2022;
+        }
+
         .logo-rhode {
-            font-size: 1.75rem;
+            font-size: 1.5rem;
             font-weight: 700;
             letter-spacing: -1px;
             color: #2f2622;
@@ -50,13 +71,25 @@
 </head>
 
 <body>
-    <div class="container my-4">
-        <!-- Barra superior com Voltar na esquerda e Logo no canto direito -->
-        <div class="d-flex justify-content-between align-items-center mb-4">
-            <a href="index.html" class="btn btn-outline-secondary">← Voltar ao Portfólio</a>
-            <a href="desafio3.html" class="logo-rhode">rhode</a>
-        </div>
+    <!-- Barra superior unificada dos desafios -->
+    <header class="barra-desafios sticky-top shadow-sm">
+        <div class="container py-2 d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <div class="d-flex align-items-center gap-3">
+                <a href="index.html" class="btn btn-sm btn-outline-secondary">← Voltar ao Portfólio</a>
+                <a href="desafio03.html" class="logo-rhode">rhode</a>
+            </div>
 
+            <nav aria-label="Todos os desafios" class="d-flex flex-wrap align-items-center gap-1 gap-sm-2">
+                <a href="desafio01.html" class="btn btn-sm btn-outline-secondary">Desafio 01</a>
+                <a href="desafio02.html" class="btn btn-sm btn-outline-secondary">Desafio 02</a>
+                <a href="desafio03.html" class="btn btn-sm btn-outline-secondary">Desafio 03</a>
+                <a href="desafio04.html" class="btn btn-sm btn-rosa-bebe active" aria-current="page">Desafio 4</a>
+                <a href="desafio05.html" class="btn btn-sm btn-outline-secondary">Desafio 05</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container my-5">
         <div class="card card-rhode mx-auto shadow-sm" style="max-width: 560px;">
             <div class="card-body p-4 p-md-5">
                 <h2 class="fw-bold mb-1">Criar Conta</h2>
@@ -94,6 +127,13 @@
                         </select>
                     </div>
 
+                    <!-- Campo de observação -->
+                    <div class="mb-3">
+                        <label for="observacao" class="form-label">Observações</label>
+                        <textarea class="form-control" id="observacao" rows="3"
+                            placeholder="Escreva aqui seus tons favoritos, dúvidas ou o que gostaria de ver nos próximos lançamentos..."></textarea>
+                    </div>
+
                     <div class="form-check mb-4">
                         <input class="form-check-input" type="checkbox" id="termos">
                         <label class="form-check-label text-muted" for="termos">
@@ -107,7 +147,7 @@
                 </form>
             </div>
         </div>
-    </div>
+    </main>
 </body>
 
 </html>

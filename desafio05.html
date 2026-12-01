@@ -13,8 +13,29 @@
             min-height: 100vh;
         }
 
+        .barra-desafios {
+            background-color: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid #f2c6ce;
+        }
+
+        .btn-rosa-bebe {
+            background-color: #f7c8d0;
+            border-color: #f7c8d0;
+            color: #3b2d2f;
+            font-weight: 500;
+        }
+
+        .btn-rosa-bebe:hover,
+        .btn-rosa-bebe:focus,
+        .btn-rosa-bebe.active {
+            background-color: #eeb2bd;
+            border-color: #eeb2bd;
+            color: #2c2022;
+        }
+
         .logo-rhode {
-            font-size: 1.75rem;
+            font-size: 1.5rem;
             font-weight: 700;
             letter-spacing: -1px;
             color: #2f2622;
@@ -93,13 +114,25 @@
 </head>
 
 <body>
-    <div class="container my-4">
-        <!-- Barra superior -->
-        <div class="d-flex justify-content-between align-items-center mb-4">
-            <a href="index.html" class="btn btn-outline-secondary">← Voltar ao Portfólio</a>
-            <a href="desafio3.html" class="logo-rhode">rhode</a>
-        </div>
+    <!-- Barra superior unificada dos desafios -->
+    <header class="barra-desafios sticky-top shadow-sm">
+        <div class="container py-2 d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <div class="d-flex align-items-center gap-3">
+                <a href="index.html" class="btn btn-sm btn-outline-secondary">← Voltar ao Portfólio</a>
+                <a href="desafio03.html" class="logo-rhode">rhode</a>
+            </div>
 
+            <nav aria-label="Todos os desafios" class="d-flex flex-wrap align-items-center gap-1 gap-sm-2">
+                <a href="desafio01.html" class="btn btn-sm btn-outline-secondary">Desafio 1</a>
+                <a href="desafio02.html" class="btn btn-sm btn-outline-secondary">Desafio 2</a>
+                <a href="desafio03.html" class="btn btn-sm btn-outline-secondary">Desafio 3</a>
+                <a href="desafio04.html" class="btn btn-sm btn-outline-secondary">Desafio 4</a>
+                <a href="desafio05.html" class="btn btn-sm btn-rosa-bebe active" aria-current="page">Desafio 5</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container my-5">
         <!-- Aviso fechável -->
         <div class="alert alert-rhode alert-dismissible fade show mb-4" role="alert">
             <strong>Bem-vinda!</strong> Você chegou ao painel da coleção <strong>rhode</strong> no projeto final.
@@ -109,7 +142,7 @@
         <!-- Cabeçalho do dashboard -->
         <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
             <h2 class="fw-bold mb-0">Gestão da Coleção</h2>
-            <a href="desafio4.html" class="btn btn-rhode">+ Novo Cadastro no Club</a>
+            <a href="desafio04.html" class="btn btn-rhode">+ Novo Cadastro no Club</a>
         </div>
 
         <!-- Tabela -->
@@ -160,7 +193,7 @@
                                     <button type="button" class="btn btn-sm btn-ver-rhode px-3" data-bs-toggle="modal"
                                         data-bs-target="#modalItem" data-titulo="03. Edição Limitada Club"
                                         data-descricao="Novidades exclusivas e edições especiais reservadas para membros do rhode club."
-                                        data-link="desafio4.html" data-texto-link="Ir para Cadastro">
+                                        data-link="desafio04.html" data-texto-link="Ir para Cadastro">
                                         Ver
                                     </button>
                                 </td>
@@ -170,7 +203,7 @@
                 </div>
             </div>
         </div>
-    </div>
+    </main>
 
     <!-- Modal de detalhes -->
     <div class="modal fade" id="modalItem" tabindex="-1" aria-labelledby="modalItemLabel" aria-hidden="true">
